@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tugas 1 - Javascript</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      margin: 20px;
+      background: #f4f6f7;
+      color: #000000;
+    }
+
+    h2 {
+      margin-bottom: 5px;
+      color: #0e61b3;
+    }
+
+    #kotak-hasil {
+      background: #facccc;
+      padding: 15px;
+      width: 500px;
+      border-radius: 8px;
+    }
+
+    h3 {
+      margin-top: 0;
+      color: #3c5db9;
+    }
+
+    p {
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <h2>Tugas 1 - Javascript</h2>
+  <p>Menghitung luas bangun datar (persegi panjang, bujur sangkar, segitiga)</p>
+
+  <div id="kotak-hasil"></div>
+
+  <script>
+    // Fungsi hitung luas persegi panjang
+    function luasPersegiPanjang(panjang, lebar) {
+      return panjang * lebar;
+    }
+
+    // Fungsi hitung luas bujur sangkar
+    function luasBujurSangkar(sisi) {
+      return sisi * sisi;
+    }
+
+    // Fungsi hitung luas segitiga
+    function luasSegitiga(alas, tinggi) {
+      return 0.5 * alas * tinggi;
+    }
+
+    // Nilai 
+    let panjang = 8, lebar = 4, sisi = 6, alas = 10, tinggi = 5;
+
+    // Hitung
+    let hasilPersegiPanjang = luasPersegiPanjang(panjang, lebar);
+    let hasilBujurSangkar = luasBujurSangkar(sisi);
+    let hasilSegitiga = luasSegitiga(alas, tinggi);
+
+    // Tampilkan
+    let kotak = document.getElementById("kotak-hasil");
+    kotak.innerHTML = `
+      <h3>Hasil Perhitungan Luas Bangun Datar</h3>
+
+      <p>
+        <b>1. Persegi Panjang</b><br>
+        Luas persegi panjang adalah panjang x lebar.<br>
+        Panjang = ${panjang}, Lebar = ${lebar}<br>
+        Jadi: ${panjang} x ${lebar} = <b>${hasilPersegiPanjang}</b>
+      </p>
+
+      <p>
+        <b>2. Bujur Sangkar</b><br>
+        Luas bujur sangkar adalah sisi x sisi.<br>
+        Sisi = ${sisi}<br>
+        Jadi: ${sisi} x ${sisi} = <b>${hasilBujurSangkar}</b>
+      </p>
+
+      <p>
+        <b>3. Segitiga</b><br>
+        Luas segitiga adalah 1/2 x alas x tinggi.<br>
+        Alas = ${alas}, Tinggi = ${tinggi}<br>
+        Jadi: 1/2 x ${alas} x ${tinggi} = <b>${hasilSegitiga}</b>
+        </p>`;
+  </script>
+</body>
+</html>
